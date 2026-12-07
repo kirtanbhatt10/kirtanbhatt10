@@ -21,16 +21,6 @@ Computer Engineering (Cyber Security) student at the Institute of Advanced Resea
 
 ## GitHub stats
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kirtanbhatt10&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=github_dark&hide_border=true&bg_color=00000000" />
-    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kirtanbhatt10&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=default&hide_border=true&bg_color=00000000" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kirtanbhatt10&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=00000000" />
-    <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirtanbhatt10&layout=compact&langs_count=6&theme=default&hide_border=true&bg_color=00000000" />
-  </picture>
-</p>
 
 <p align="center">
   <picture>
